@@ -1,14 +1,52 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8">
-        <title>Under Construction</title>
-    </head>
-    <body>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hockey 101 | Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="home">
+    <header>
+        <a href="index.html">
+            <img class="logo" src="images/nhl-logo.jpg" alt="NHL Logo">
+        </a>
         <nav>
-            <a href="../index.html">Back to Main Page</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="pastrnak.html">Players</a></li>
+                <li><a href="teams.html">Teams</a></li>
+                <li><a href="history.html">History</a></li>
+                <li><a href="stats.html">Stats</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
         </nav>
+        
+    </header>
 
-        <h1>Under Construction!</h1>
-
-        <img src="image1.jpg" alt="Under Construction">
+    <main class="content">
+        <section class="hero">
+            <div>
+                <h1>Welcome to <span class="highlight">Hockey 101</span></h1>
+                <p>Hockey is fast, physical and loud, and the NHL is where the best players in the world show off their talent</p>
+                <p>The National Hockey League (NHL) was founded in Montreal in 1917 and is the top professional hockey league in the world, with 32 teams across the United States and Canada. Each team plays 84 games in the regular season, and 16 teams move on to the playoffs, where four rounds of best-of-seven series decide who wins the Stanley Cup. A game has three 20-minute periods, with six players per team on the ice at once. Use the menu above to learn about David Pastrnak, the Boston Bruins, and their history and stats.</p>
+                <h2>The Basic Rules</h2>
+                    <ol>
+                        <li><strong>Periods:</strong> a game has three 20-minute periods.</li>
+                        <li><strong>Players:</strong> each team has six players on the ice, one goalie and five skaters.</li>
+                        <li><strong>Scoring:</strong> you score by shooting the puck into the other team's net, and the team with more goals wins.</li>
+                        <li><strong>Penalties:</strong> breaking a rule sends a player to the penalty box, usually for two minutes, and the other team gets a power play.</li>
+                        <li><strong>Offside:</strong> a player can't cross into the attacking zone before the puck does.</li>
+                        <li><strong>Icing:</strong> shooting the puck from your own half of the ice all the way past the other team's goal line stops play.</li>
+                        <li><strong>Overtime:</strong> if a regular-season game is tied, a short overtime period and then a shootout decide it.</li>
+                    </ol>
+            </div>
+        </section>
+        <button id="fact-button">Show me a hockey fact</button>
+        <p id="fact-text"></p>
+    </main>
+    <footer>&copy; 2026 Hockey 101 | Created by Stephen Hubis | Stats from ESPN and NHL.com</footer>
+    <script src="script.js"></script>
+</body>
+</html>
